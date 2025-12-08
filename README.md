@@ -1,6 +1,7 @@
-# Terms Reminder App
-
+# Terms Reminder App 
 A comprehensive legal document management and reminder system with calendar features, built with Next.js and Node.js.
+
+https://terms-reminder-app.vercel.app/
 
 ## Project Structure
 
